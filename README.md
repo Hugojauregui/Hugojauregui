@@ -11,7 +11,8 @@
 <h3 align="center">I build software that runs in production — and stays running.</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Based_in-Guadalajara,_MX-0D0F14?style=for-the-badge&labelColor=0D0F14&color=C74634" alt="Based in Guadalajara">
+  <a href="https://hugojauregui.github.io/portfolio/"><img src="https://img.shields.io/badge/%E2%86%92_View_Portfolio-hugojauregui.github.io-C74634?style=for-the-badge&logoColor=white" alt="Open portfolio"></a>
+  <img src="https://img.shields.io/badge/Based_in-Guadalajara,_MX-0D0F14?style=for-the-badge&labelColor=0D0F14&color=8A91A0" alt="Based in Guadalajara">
   <img src="https://img.shields.io/badge/Open_to-Full--stack_%26_Backend_roles-0D0F14?style=for-the-badge&labelColor=0D0F14&color=3FCF8E" alt="Open to full-stack and backend roles">
   <img src="https://img.shields.io/badge/English-B1_Certified-0D0F14?style=for-the-badge&labelColor=0D0F14&color=8FA8C8" alt="English B1 certified">
 </p>
@@ -47,6 +48,8 @@ open_to     full-stack / backend / platform engineering — new grad & junior
 | **04** | [**Analizador-Lexico**](https://github.com/Hugojauregui/Analizador-Lexico) | Lexical analyzer written from scratch — automata, tokens, grammar | `Compiler design` | Public repo |
 
 > Source for VenusSoft and Nuvoria is private. I'm happy to walk through the architecture, the data model, or the release pipeline in an interview.
+
+**[→ Full case studies, experience and verifiable certifications: hugojauregui.github.io/portfolio](https://hugojauregui.github.io/portfolio/)**
 
 **What I actually did on them**
 
@@ -114,7 +117,8 @@ open_to     full-stack / backend / platform engineering — new grad & junior
 ### Let's talk
 
 <p>
-  <a href="mailto:hugo.jauregui05@gmail.com"><img src="https://img.shields.io/badge/Email-hugo.jauregui05@gmail.com-C74634?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://hugojauregui.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_Case_Studies-C74634?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:hugo.jauregui05@gmail.com"><img src="https://img.shields.io/badge/Email-hugo.jauregui05@gmail.com-0D0F14?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/Hugojauregui"><img src="https://img.shields.io/badge/GitHub-Hugojauregui-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="tel:+523313403270"><img src="https://img.shields.io/badge/%2B52_33_1340_3270-0D0F14?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"></a>
 </p>

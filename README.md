@@ -11,7 +11,7 @@
 <h3 align="center">I build software that runs in production — and stays running.</h3>
 
 <p align="center">
-  <a href="https://hugojauregui.github.io/portfolio/"><img src="https://img.shields.io/badge/%E2%86%92_View_Portfolio-hugojauregui.github.io-C74634?style=for-the-badge&logoColor=white" alt="Open portfolio"></a>
+  <a href="https://hugojauregui.github.io/portfolio/"><img src="https://img.shields.io/badge/%E2%86%92_Portfolio-hugojauregui.github.io%2Fportfolio-C74634?style=for-the-badge&logoColor=white" alt="Open portfolio"></a>
   <img src="https://img.shields.io/badge/Based_in-Guadalajara,_MX-0D0F14?style=for-the-badge&labelColor=0D0F14&color=8A91A0" alt="Based in Guadalajara">
   <img src="https://img.shields.io/badge/Open_to-Full--stack_%26_Backend_roles-0D0F14?style=for-the-badge&labelColor=0D0F14&color=3FCF8E" alt="Open to full-stack and backend roles">
   <img src="https://img.shields.io/badge/English-B1_Certified-0D0F14?style=for-the-badge&labelColor=0D0F14&color=8FA8C8" alt="English B1 certified">
